@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Privacy Policy — SplitNote by AVS Music Life</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --purple: #7C3AED;
+    --purple-light: #EDE9FE;
+    --purple-mid: #5B21B6;
+    --dark: #1A0A2E;
+    --dark-text: #D4B4F8;
+    --ink: #111827;
+    --muted: #6B7280;
+    --border: #E5E7EB;
+    --bg: #F9F8FF;
+    --white: #FFFFFF;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.7;
+    font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* ── Header ── */
+  header {
+    background: var(--dark);
+    padding: 0 24px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid rgba(212,180,248,0.1);
+  }
+  .header-inner {
+    max-width: 860px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 62px;
+  }
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+  }
+  .logo-icon {
+    width: 34px;
+    height: 34px;
+    background: var(--purple);
+    border-radius: 9px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Syne', sans-serif;
+    font-weight: 800;
+    font-size: 13px;
+    color: white;
+    letter-spacing: -0.5px;
+  }
+  .logo-text {
+    font-family: 'Syne', sans-serif;
+    font-weight: 700;
+    font-size: 16px;
+    color: var(--dark-text);
+    letter-spacing: -0.3px;
+  }
+  .header-label {
+    font-size: 11px;
+    color: rgba(212,180,248,0.5);
+    font-weight: 400;
+    letter-spacing: 0.5px;
+  }
+
+  /* ── Hero ── */
+  .hero {
+    background: var(--dark);
+    padding: 60px 24px 70px;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -60px; right: -60px;
+    width: 320px; height: 320px;
+    background: radial-gradient(circle, rgba(124,58,237,0.25) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  .hero::after {
+    content: '';
+    position: absolute;
+    bottom: -40px; left: 10%;
+    width: 200px; height: 200px;
+    background: radial-gradient(circle, rgba(124,58,237,0.12) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  .hero-inner {
+    max-width: 860px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 1;
+  }
+  .hero-eyebrow {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--purple);
+    background: rgba(124,58,237,0.15);
+    border: 1px solid rgba(124,58,237,0.3);
+    padding: 4px 12px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+  }
+  .hero h1 {
+    font-family: 'Syne', sans-serif;
+    font-size: clamp(32px, 5vw, 50px);
+    font-weight: 800;
+    color: white;
+    line-height: 1.1;
+    letter-spacing: -1px;
+    margin-bottom: 16px;
+  }
+  .hero h1 span { color: var(--dark-text); }
+  .hero-sub {
+    font-size: 16px;
+    color: rgba(212,180,248,0.65);
+    font-weight: 300;
+    max-width: 520px;
+    line-height: 1.6;
+  }
+  .hero-meta {
+    margin-top: 28px;
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+  }
+  .hero-meta-item {
+    font-size: 12px;
+    color: rgba(212,180,248,0.45);
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .hero-meta-item strong {
+    color: rgba(212,180,248,0.8);
+    font-weight: 500;
+  }
+  .dot {
+    width: 4px; height: 4px;
+    border-radius: 50%;
+    background: var(--purple);
+    display: inline-block;
+  }
+
+  /* ── Trust strip ── */
+  .trust-strip {
+    background: var(--purple-light);
+    border-bottom: 1px solid rgba(124,58,237,0.15);
+  }
+  .trust-inner {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 14px 24px;
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    flex-wrap: wrap;
+  }
+  .trust-item {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 12px;
+    color: var(--purple-mid);
+    font-weight: 500;
+  }
+  .trust-icon {
+    width: 18px; height: 18px;
+    background: var(--purple);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+  .trust-icon svg { width: 10px; height: 10px; fill: white; }
+
+  /* ── Layout ── */
+  .main-wrap {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 56px 24px 80px;
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: 48px;
+    align-items: start;
+  }
+
+  /* ── Sidebar TOC ── */
+  .toc {
+    position: sticky;
+    top: 82px;
+  }
+  .toc-label {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 12px;
+  }
+  .toc-list { list-style: none; }
+  .toc-list li { margin-bottom: 2px; }
+  .toc-list a {
+    display: block;
+    font-size: 13px;
+    color: var(--muted);
+    text-decoration: none;
+    padding: 5px 10px;
+    border-radius: 7px;
+    border-left: 2px solid transparent;
+    transition: all 0.18s ease;
+    line-height: 1.4;
+  }
+  .toc-list a:hover {
+    color: var(--purple);
+    background: var(--purple-light);
+    border-left-color: var(--purple);
+  }
+  .toc-list a.active {
+    color: var(--purple);
+    background: var(--purple-light);
+    border-left-color: var(--purple);
+    font-weight: 500;
+  }
+
+  /* ── Content ── */
+  .content section {
+    margin-bottom: 48px;
+    animation: fadeUp 0.4s ease both;
+  }
+  .content section:nth-child(1) { animation-delay: 0.05s; }
+  .content section:nth-child(2) { animation-delay: 0.10s; }
+  .content section:nth-child(3) { animation-delay: 0.15s; }
+  .content section:nth-child(4) { animation-delay: 0.20s; }
+  .content section:nth-child(5) { animation-delay: 0.25s; }
+  .content section:nth-child(6) { animation-delay: 0.30s; }
+  .content section:nth-child(7) { animation-delay: 0.35s; }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(16px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  .section-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 18px;
+  }
+  .section-num {
+    width: 32px; height: 32px;
+    background: var(--dark);
+    border-radius: 9px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Syne', sans-serif;
+    font-weight: 700;
+    font-size: 13px;
+    color: var(--dark-text);
+    flex-shrink: 0;
+  }
+  .content h2 {
+    font-family: 'Syne', sans-serif;
+    font-size: 19px;
+    font-weight: 700;
+    color: var(--ink);
+    letter-spacing: -0.3px;
+  }
+  .content p {
+    font-size: 15px;
+    color: #374151;
+    margin-bottom: 12px;
+    line-height: 1.75;
+  }
+  .content p:last-child { margin-bottom: 0; }
+
+  /* Highlight box */
+  .highlight-box {
+    background: var(--purple-light);
+    border: 1px solid rgba(124,58,237,0.2);
+    border-left: 3px solid var(--purple);
+    border-radius: 10px;
+    padding: 16px 18px;
+    margin-bottom: 14px;
+  }
+  .highlight-box p {
+    font-size: 14px;
+    color: var(--purple-mid);
+    margin: 0;
+    font-weight: 500;
+  }
+
+  /* Zero data card */
+  .zero-card {
+    background: var(--dark);
+    border-radius: 14px;
+    padding: 22px 24px;
+    margin-bottom: 18px;
+  }
+  .zero-card-title {
+    font-family: 'Syne', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: white;
+    margin-bottom: 12px;
+  }
+  .zero-list { list-style: none; }
+  .zero-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 14px;
+    color: var(--dark-text);
+    padding: 6px 0;
+    border-bottom: 1px solid rgba(212,180,248,0.08);
+    line-height: 1.5;
+  }
+  .zero-list li:last-child { border-bottom: none; }
+  .zero-check {
+    width: 18px; height: 18px;
+    background: rgba(124,58,237,0.35);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    margin-top: 1px;
+  }
+  .zero-check svg { width: 9px; height: 9px; fill: #D4B4F8; }
+
+  /* Contact card */
+  .contact-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 22px 24px;
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+  }
+  .contact-avatar {
+    width: 44px; height: 44px;
+    background: var(--purple);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Syne', sans-serif;
+    font-weight: 800;
+    font-size: 14px;
+    color: white;
+    flex-shrink: 0;
+  }
+  .contact-info { flex: 1; }
+  .contact-name {
+    font-family: 'Syne', sans-serif;
+    font-weight: 700;
+    font-size: 15px;
+    color: var(--ink);
+    margin-bottom: 6px;
+  }
+  .contact-detail {
+    font-size: 13px;
+    color: var(--muted);
+    line-height: 1.6;
+    margin-bottom: 2px;
+  }
+  .contact-detail a {
+    color: var(--purple);
+    text-decoration: none;
+    font-weight: 500;
+  }
+  .contact-detail a:hover { text-decoration: underline; }
+
+  /* Divider */
+  hr.section-divider {
+    border: none;
+    border-top: 1px solid var(--border);
+    margin-bottom: 48px;
+  }
+
+  /* Footer */
+  footer {
+    background: var(--dark);
+    padding: 32px 24px;
+    text-align: center;
+  }
+  .footer-inner { max-width: 860px; margin: 0 auto; }
+  .footer-logo {
+    font-family: 'Syne', sans-serif;
+    font-weight: 800;
+    font-size: 18px;
+    color: var(--dark-text);
+    margin-bottom: 6px;
+  }
+  .footer-tagline {
+    font-size: 12px;
+    color: rgba(212,180,248,0.4);
+    margin-bottom: 16px;
+  }
+  .footer-copy {
+    font-size: 12px;
+    color: rgba(212,180,248,0.3);
+  }
+
+  /* Responsive */
+  @media (max-width: 680px) {
+    .main-wrap {
+      grid-template-columns: 1fr;
+    }
+    .toc { display: none; }
+    .hero { padding: 44px 20px 52px; }
+    .trust-inner { gap: 16px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- Hero -->
+<div class="hero">
+  <div class="hero-inner">
+    <div class="hero-eyebrow">Legal &amp; Privacy</div>
+    <h1>Your privacy is<br><span>our default.</span></h1>
+    <p class="hero-sub">SplitNote was built with a simple principle, what happens on your phone stays on your phone. We collect nothing, store nothing, and share nothing.</p>
+    <div class="hero-meta">
+      <span class="hero-meta-item"><span class="dot"></span> Effective: <strong>April 5, 2026</strong></span>
+      <span class="hero-meta-item"><span class="dot"></span> App: <strong>SplitNote v1.0</strong></span>
+      <span class="hero-meta-item"><span class="dot"></span> Developer: <strong>AVS Music Life Ltd.</strong></span>
+    </div>
+  </div>
+</div>
+
+<!-- Trust Strip -->
+<div class="trust-strip">
+  <div class="trust-inner">
+    <div class="trust-item">
+      <div class="trust-icon">
+        <svg viewBox="0 0 10 10"><path d="M2 5l2 2 4-4"/></svg>
+      </div>
+      No data collected
+    </div>
+    <div class="trust-item">
+      <div class="trust-icon">
+        <svg viewBox="0 0 10 10"><path d="M2 5l2 2 4-4"/></svg>
+      </div>
+      No internet required
+    </div>
+    <div class="trust-item">
+      <div class="trust-icon">
+        <svg viewBox="0 0 10 10"><path d="M2 5l2 2 4-4"/></svg>
+      </div>
+      No permissions needed
+    </div>
+    <div class="trust-item">
+      <div class="trust-icon">
+        <svg viewBox="0 0 10 10"><path d="M2 5l2 2 4-4"/></svg>
+      </div>
+      No third-party sharing
+    </div>
+    <div class="trust-item">
+      <div class="trust-icon">
+        <svg viewBox="0 0 10 10"><path d="M2 5l2 2 4-4"/></svg>
+      </div>
+      No ads, ever
+    </div>
+  </div>
+</div>
+
+<!-- Main content -->
+<div class="main-wrap">
+
+  <!-- Sidebar TOC -->
+  <aside class="toc">
+    <p class="toc-label">Contents</p>
+    <ul class="toc-list">
+      <li><a href="#overview" class="active">Overview</a></li>
+      <li><a href="#no-data">No Data Collection</a></li>
+      <li><a href="#local-storage">Local Storage</a></li>
+      <li><a href="#permissions">Permissions</a></li>
+      <li><a href="#third-parties">Third Parties</a></li>
+      <li><a href="#children">Children</a></li>
+      <li><a href="#changes">Policy Changes</a></li>
+      <li><a href="#contact">Contact Us</a></li>
+    </ul>
+  </aside>
+
+  <!-- Content -->
+  <article class="content">
+
+    <section id="overview">
+      <div class="section-header">
+        <div class="section-num">01</div>
+        <h2>Overview</h2>
+      </div>
+      <div class="highlight-box">
+        <p>SplitNote does not collect, transmit, or store any personal data on any server. Everything stays on your device.</p>
+      </div>
+      <p>This Privacy Policy explains how SplitNote ("the App"), developed by AVS Music Life Ltd. ("we", "us", or "our"), handles your information. SplitNote is a fully offline mobile application consisting of two tools: a Royalty Split Calculator and a Lyrics Notepad.</p>
+      <p>Because SplitNote works entirely offline and requires no account or login, this policy is straightforward, we have no access to anything you do in the app.</p>
+    </section>
+
+    <section id="no-data">
+      <div class="section-header">
+        <div class="section-num">02</div>
+        <h2>No Data Collection</h2>
+      </div>
+      <div class="zero-card">
+        <div class="zero-card-title">What we do NOT collect</div>
+        <ul class="zero-list">
+          <li>
+            <div class="zero-check"><svg viewBox="0 0 10 10"><path d="M2 5l2 2 4-4"/></svg></div>
+            Personal information: name, email, phone number, or identity of any kind
+          </li>
+          <li>
+            <div class="zero-check"><svg viewBox="0 0 10 10"><path d="M2 5l2 2 4-4"/></svg></div>
+            Song lyrics, titles, or any content you write in the Lyrics Notepad
+          </li>
+          <li>
+            <div class="zero-check"><svg viewBox="0 0 10 10"><path d="M2 5l2 2 4-4"/></svg></div>
+            Revenue figures, collaborator names, or split percentages entered in the calculator
+          </li>
+          <li>
+            <div class="zero-check"><svg viewBox="0 0 10 10"><path d="M2 5l2 2 4-4"/></svg></div>
+            Device identifiers, IP addresses, or location data
+          </li>
+          <li>
+            <div class="zero-check"><svg viewBox="0 0 10 10"><path d="M2 5l2 2 4-4"/></svg></div>
+            Usage analytics, crash reports, or behavioral data
+          </li>
+          <li>
+            <div class="zero-check"><svg viewBox="0 0 10 10"><path d="M2 5l2 2 4-4"/></svg></div>
+            Advertising identifiers or tracking cookies
+          </li>
+        </ul>
+      </div>
+      <p>SplitNote has no backend server, no database, no analytics SDK, and no advertising network integration of any kind. We are technically incapable of accessing your data.</p>
+    </section>
+
+    <section id="local-storage">
+      <div class="section-header">
+        <div class="section-num">03</div>
+        <h2>Local Storage</h2>
+      </div>
+      <p>To provide a useful experience, SplitNote saves your data locally on your device using Android's SharedPreferences system. This includes your saved songs lyrics, collaborator names, and percentage splits.</p>
+      <p>This data:</p>
+      <p>— Never leaves your device<br>— Is not backed up to any cloud service by SplitNote<br>— Is only accessible by the SplitNote app itself<br>— Is permanently deleted when you uninstall the app</p>
+      <p>You are in full control. You can clear all app data at any time from your phone's Settings → Apps → SplitNote → Clear Data.</p>
+    </section>
+
+    <section id="permissions">
+      <div class="section-header">
+        <div class="section-num">04</div>
+        <h2>Permissions</h2>
+      </div>
+      <div class="highlight-box">
+        <p>SplitNote requests zero Android permissions. It does not access your camera, microphone, contacts, storage, location, or any other sensitive system resource.</p>
+      </div>
+      <p>The app functions entirely within its own sandboxed environment. No system permission dialogs will ever appear when using SplitNote.</p>
+    </section>
+
+    <section id="third-parties">
+      <div class="section-header">
+        <div class="section-num">05</div>
+        <h2>Third Parties &amp; Internet Access</h2>
+      </div>
+      <p>SplitNote does not connect to the internet. There are no third-party SDKs, analytics services, advertising networks, or social media integrations embedded in the app.</p>
+      <p>We do not share any information with any third party because we have no information to share. No data is sold, rented, traded, or disclosed to any external entity under any circumstance.</p>
+      <p>SplitNote is listed on the Google Play Store. Google may collect certain information about your device and app installation under their own privacy policy, which is independent of this policy and our app.</p>
+    </section>
+
+    <section id="children">
+      <div class="section-header">
+        <div class="section-num">06</div>
+        <h2>Children's Privacy</h2>
+      </div>
+      <p>SplitNote does not knowingly collect any information from anyone, including children. Since the app collects no data whatsoever, it is safe for users of all ages.</p>
+      <p>If you are a parent or guardian and have concerns about your child's use of the app, please feel free to contact us. Though we can confirm no personal data is ever collected or stored remotely.</p>
+    </section>
+
+    <section id="changes">
+      <div class="section-header">
+        <div class="section-num">07</div>
+        <h2>Changes to This Policy</h2>
+      </div>
+      <p>We may update this Privacy Policy from time to time. Any changes will be reflected on this page with a revised effective date. If a future version of SplitNote introduces any data-related features, this policy will be updated clearly before the update is published.</p>
+      <p>We encourage you to review this page periodically. Your continued use of the app after any changes constitutes your acceptance of the updated policy.</p>
+    </section>
+
+    <hr class="section-divider" />
+
+    <section id="contact">
+      <div class="section-header">
+        <div class="section-num">08</div>
+        <h2>Contact Us</h2>
+      </div>
+      <p>If you have any questions about this Privacy Policy or about SplitNote, you can reach us at:</p>
+      <div class="contact-card">
+        <div class="contact-info">
+          <div class="contact-name">AVS Music Life Ltd.</div>
+          <div class="contact-detail">&#9993; <a href="mailto:support@avsmusiclife.world">support@avsmusiclife.world</a></div>
+          <div class="contact-detail">&#127760; <a href="https://avsmusiclife.world" target="_blank">avsmusiclife.world</a></div>
+        </div>
+      </div>
+    </section>
+
+  </article>
+</div>
+
+<!-- Footer -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-copy">&copy; 2026 AVS Music Life Ltd. All rights reserved.</div>
+  </div>
+</footer>
+
+<script>
+  // Highlight active TOC item on scroll
+  const sections = document.querySelectorAll('section[id]');
+  const tocLinks = document.querySelectorAll('.toc-list a');
+
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        tocLinks.forEach(a => a.classList.remove('active'));
+        const active = document.querySelector(`.toc-list a[href="#${entry.target.id}"]`);
+        if (active) active.classList.add('active');
+      }
+    });
+  }, { rootMargin: '-20% 0px -70% 0px' });
+
+  sections.forEach(s => observer.observe(s));
+</script>
+
+</body>
+</html>
